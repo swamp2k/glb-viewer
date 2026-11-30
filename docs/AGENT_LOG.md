@@ -12,3 +12,10 @@
   - Noted that no `wrangler.toml`/`wrangler.jsonc` or `web/` directory exists in the repo; Cloudflare Pages deployment referenced in `NOW.md` is managed externally.
   - Noted that no `test` or `lint` npm scripts exist in `package.json`, and any push to `main` triggers `.github/workflows/release.yml`.
 - **Next steps:** Review `chore/unify-agent-docs` diff and merge/push when ready to trigger release/Pages build if desired.
+
+## 2026-11-30 — Supervisor review corrections
+- **Agent used:** Claude Opus 5.5 (Supervisor)
+- **Summary of changes:**
+  - Reverted `NOW.md` to the `main` version so the project bookmark is preserved (supersedes the `NOW.md` update noted above).
+- **Gotchas/Decisions:** Applied after owner review; documentation only.
+- **Next steps:** Review and merge `chore/unify-agent-docs`.
